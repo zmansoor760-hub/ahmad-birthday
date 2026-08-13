@@ -103,3 +103,17 @@ button:active {
     letter-spacing: 1px;
     text-shadow: 0 2px 8px rgba(0,0,0,0.25);
 }
+    -#letter {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  color: inherit;
+  line-height: 1.7;
+}
+
+#letter p {
+  margin-bottom: 20px;
+}
