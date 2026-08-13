@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,11 +22,14 @@
 
     <div id="countdown">Loading countdown...</div>
 
-    <button id="openLetter">Open My Letter 💌</button>
+    <button onclick="document.getElementById('letter').style.display='block'; this.style.display='none';">
+      Open My Letter 💌
+    </button>
 
     <p class="small">made with lots of effort 😭🍒</p>
 
-    <div id="letter">
+    <div id="letter" style="display: none;">
+
       <p>
         I just hope that when you look back at this birthday someday,
         you remember that someone genuinely wanted you to smile today.
@@ -42,17 +46,14 @@
         Please take care of yourself, keep being your crazy nonchalant
         self 😭, and have the most amazing year ever. 🍒❤️
       </p>
-    </div>
 
-    
+    </div>
 
   </div>
 
   <button id="topButton" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
     ↑ Back to Top
   </button>
-
-  <script src="script.js"></script>
 
 </body>
 </html>
